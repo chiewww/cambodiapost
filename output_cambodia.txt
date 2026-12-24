@@ -1,6 +1,6 @@
 CAMBODIA POST - INTERNATIONAL LETTER SERVICE (weight 0.02 kg)
 Destinations on Cambodia Post list: 190
-Available: 65 | Suspended: 124 | Missing from Cambodia Post list: 58
+Available: 65 | Suspended: 123 | Missing from Cambodia Post list: 58
 
 === AVAILABLE DESTINATIONS (Cambodia Post order) ===
 12. Armenia 2,100 ៛ 17 to 24 days
@@ -163,7 +163,6 @@ Available: 65 | Suspended: 124 | Missing from Cambodia Post list: 58
 172. Paraguay ("Oops" Pop up window showed up)
 182. Russia Federation (The) ("Oops" Pop up window showed up)
 183. Rwanda ("Oops" Pop up window showed up)
-194. Saudi Arabia ("Oops" Pop up window showed up)
 203. Solomon Island ("Oops" Pop up window showed up)
 210. Sudan (The) ("Oops" Pop up window showed up)
 202. Slovenia ("Oops" Pop up window showed up)
@@ -257,3 +256,4 @@ Available: 65 | Suspended: 124 | Missing from Cambodia Post list: 58
 
 === NOT CHECKED (error, will retry next run) ===
 31. Brazil
+194. Saudi Arabia

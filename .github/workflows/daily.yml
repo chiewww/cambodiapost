@@ -1,4 +1,4 @@
-name: Daily Cambodia Post check
+name: Monitor Cambodia Post 
 
 on:
   schedule:
